@@ -23,11 +23,11 @@ Writing about LLMs, RAG, agents, and production-grade AI at **[buildingai.in](ht
 ### 📝 Latest posts from buildingai.in
 
 <!-- BLOG-POST-LIST:START -->
-- [Ports and Adapters in the Front End](https://www.buildingai.in/learning/frontend-ports-and-adapters-in-the-front-end)
-- [Module Boundaries and Public APIs](https://www.buildingai.in/learning/frontend-module-boundaries-and-public-apis)
-- [Layered and Clean Architecture for the UI](https://www.buildingai.in/learning/frontend-layered-and-clean-architecture-for-ui)
-- [Component-Based Architecture](https://www.buildingai.in/learning/frontend-component-based-architecture)
-- [Client-Side Routing Architecture](https://www.buildingai.in/learning/frontend-client-side-routing-architecture)
+- [Cross-Site Scripting &lpar;XSS&rpar; and Its Defenses](https://www.buildingai.in/learning/frontend-xss-defenses)
+- [Reading a Network Waterfall: Putting Web Fundamentals to Work](https://www.buildingai.in/learning/frontend-web-fundamentals-capstone-waterfall)
+- [Web Components and the Shadow DOM](https://www.buildingai.in/learning/frontend-web-components-and-shadow-dom)
+- [Visual Regression Testing](https://www.buildingai.in/learning/frontend-visual-regression-testing)
+- [URL State](https://www.buildingai.in/learning/frontend-url-state)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [See all posts](https://buildingai.in/blog)
