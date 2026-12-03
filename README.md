@@ -23,11 +23,11 @@ Writing about LLMs, RAG, agents, and production-grade AI at **[buildingai.in](ht
 ### 📝 Latest posts from buildingai.in
 
 <!-- BLOG-POST-LIST:START -->
-- [Cross-Site Scripting &lpar;XSS&rpar; and Its Defenses](https://www.buildingai.in/learning/frontend-xss-defenses)
-- [Reading a Network Waterfall: Putting Web Fundamentals to Work](https://www.buildingai.in/learning/frontend-web-fundamentals-capstone-waterfall)
-- [Web Components and the Shadow DOM](https://www.buildingai.in/learning/frontend-web-components-and-shadow-dom)
-- [Visual Regression Testing](https://www.buildingai.in/learning/frontend-visual-regression-testing)
-- [URL State](https://www.buildingai.in/learning/frontend-url-state)
+- [WebView and Hybrid App Architecture](https://www.buildingai.in/learning/frontend-webview-and-hybrid-app-architecture)
+- [Front-End Case Study: WhatsApp Web-Style Chat](https://www.buildingai.in/learning/frontend-web-chat-application)
+- [Front-End Case Study: Netflix- or YouTube-Style Video Front End](https://www.buildingai.in/learning/frontend-video-streaming-front-end)
+- [Undo, Redo and Event Sourcing in the UI](https://www.buildingai.in/learning/frontend-undo-redo-and-event-sourcing-in-the-ui)
+- [Front-End Case Study: Travel Booking Flow](https://www.buildingai.in/learning/frontend-travel-booking-flow)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [See all posts](https://buildingai.in/blog)
