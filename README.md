@@ -23,11 +23,11 @@ Writing about LLMs, RAG, agents, and production-grade AI at **[buildingai.in](ht
 ### 📝 Latest posts from buildingai.in
 
 <!-- BLOG-POST-LIST:START -->
-- [WebView and Hybrid App Architecture](https://www.buildingai.in/learning/frontend-webview-and-hybrid-app-architecture)
-- [Front-End Case Study: WhatsApp Web-Style Chat](https://www.buildingai.in/learning/frontend-web-chat-application)
-- [Front-End Case Study: Netflix- or YouTube-Style Video Front End](https://www.buildingai.in/learning/frontend-video-streaming-front-end)
-- [Undo, Redo and Event Sourcing in the UI](https://www.buildingai.in/learning/frontend-undo-redo-and-event-sourcing-in-the-ui)
-- [Front-End Case Study: Travel Booking Flow](https://www.buildingai.in/learning/frontend-travel-booking-flow)
+- [Chain, route, parallelise, evaluate: workflows before agents](https://www.buildingai.in/learning/agentic-java-workflow-patterns)
+- [Where to use AI agents: seven use cases with architectures](https://www.buildingai.in/learning/agentic-java-use-cases)
+- [Designing Tools an Agent Can Use Safely](https://www.buildingai.in/learning/agentic-java-tools)
+- [Testing and evaluating agents in Java](https://www.buildingai.in/learning/agentic-java-testing-evals)
+- [Build an Agent with Spring AI](https://www.buildingai.in/learning/agentic-java-spring-ai)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [See all posts](https://buildingai.in/blog)
